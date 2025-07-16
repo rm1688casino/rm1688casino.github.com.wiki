@@ -1,5 +1,3 @@
-Welcome to the rm1688casino.github.com wiki!
-
 <p>
 <a href="https://about.me/rm1688">https://about.me/rm1688</a><br>
 <a href="https://github.com/rm1688casino">https://github.com/rm1688casino</a><br>
